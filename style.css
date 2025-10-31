@@ -1,0 +1,64 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6f1eb;
+  color: #3a2618;
+  margin: 0;
+  padding-top: 70px;
+}
+
+/* COLORS */
+.bg-dark-brown {
+  background-color: #3b2a20;
+}
+.text-dark-brown {
+  color: #3b2a20;
+}
+.bg-beige {
+  background-color: #f0e3d0;
+}
+.bg-light-brown {
+  background-color: #e8d6c0;
+}
+.btn-brown {
+  background-color: #7b4b2a;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+.btn-brown:hover {
+  background-color: #5d3720;
+}
+
+/* Banner */
+.banner {
+  background: url('images/banner5.jpg') center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+}
+.banner .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+.banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 10px;
+  background-color: #fff9f4;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
